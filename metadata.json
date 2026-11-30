@@ -1,0 +1,8 @@
+{
+  "name": "Menorah Pathfinder Club",
+  "description": "Bilingual (English & Amharic) official portal for Menorah Pathfinder Club (የሜኖራ ጎዳና ፈላጊ ክለብ) at Durame Seventh-day Adventist Church.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

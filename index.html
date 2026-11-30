@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Menorah Pathfinder Club | የሜኖራ ጎዳና ፈላጊ ክለብ — Durame SDA Church</title>
+    <meta
+      name="description"
+      content="Official bilingual portal for Menorah Pathfinder Club (የሜኖራ ጎዳና ፈላጊ ክለብ) at Durame Seventh-day Adventist Church. Explore club history, progressive classes, dual-calendar events, leadership, and youth registration."
+    />
+    <meta name="theme-color" content="#0F172A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Menorah Club" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <script>
+      window.__deferredPWAInstallPrompt = window.__deferredPWAInstallPrompt || null;
+      window.__pwaAppInstalled = window.__pwaAppInstalled || false;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__deferredPWAInstallPrompt = e;
+        window.dispatchEvent(new CustomEvent('menorah:beforeinstallprompt'));
+      });
+      window.addEventListener('appinstalled', function () {
+        window.__deferredPWAInstallPrompt = null;
+        window.__pwaAppInstalled = true;
+        window.dispatchEvent(new CustomEvent('menorah:appinstalled'));
+      });
+    </script>
+    <meta property="og:title" content="Menorah Pathfinder Club | የሜኖራ ጎዳና ፈላጊ ክለብ" />
+    <meta
+      property="og:description"
+      content="Training youth in spirit, mind, and body to be light to the world — Durame Seventh-day Adventist Church."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#F59E0B]/25 selection:text-[#0F172A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', system-ui, sans-serif;
+    --font-sans: 'DM Sans', 'Noto Sans Ethiopic', system-ui, sans-serif;
+    --font-ethiopic: 'Noto Sans Ethiopic', 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  html[lang="am"] body {
+    font-family: var(--font-ethiopic);
+    line-height: 1.78;
+    letter-spacing: 0.01em;
+  }
+
+  html[lang="am"] h1,
+  html[lang="am"] h2,
+  html[lang="am"] h3,
+  html[lang="am"] h4 {
+    font-family: var(--font-ethiopic);
+    line-height: 1.45;
+  }
+
+  html[lang="en"] h1,
+  html[lang="en"] h2,
+  html[lang="en"] h3,
+  html[lang="en"] h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+body.unconfirmed-member-shield {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body.unconfirmed-member-shield
+  *:not(input):not(textarea):not(select):not([contenteditable='true']) {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body.unconfirmed-member-shield img,
+body.unconfirmed-member-shield video,
+body.unconfirmed-member-shield audio,
+body.unconfirmed-member-shield [data-protected-media="true"] {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+html.security-privacy-curtain body {
+  background-color: #050814 !important;
+}
+
+html.security-privacy-curtain body #root > div:not([data-shutdown-screen="true"]) {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+@media print {
+  body.unconfirmed-member-shield > * {
+    display: none !important;
+  }
+
+  body.unconfirmed-member-shield::before {
+    content: 'Menorah Pathfinder Club — Printing and PDF export are restricted to Admin/Owner-approved members only.';
+    display: block;
+    padding: 3rem;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    text-align: center;
+  }
+}
+
